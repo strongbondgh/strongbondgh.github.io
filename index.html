@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strong Bond Group</title>
+  <meta name="theme-color" content="#0D2240">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Strong Bond">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D2240'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='%23C9A227' text-anchor='middle'%3ESB%3C/text%3E%3C/svg%3E">
+  <style>
+    html, body { margin: 0; height: 100%; background: #0D2240; }
+    #app { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; background: #F4F6FA; }
+    #wait { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; font: 16px Arial, sans-serif; gap: 14px; }
+    #wait a { color: #C9A227; }
+    .ring { width: 38px; height: 38px; border: 4px solid rgba(255,255,255,.25); border-top-color: #C9A227; border-radius: 50%; animation: spin 1s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div id="wait"><div class="ring"></div><div>Opening Strong Bond…</div>
+    <div style="font-size:14px;opacity:.8">Taking long? <a id="direct" target="_top" href="#">Open it directly</a></div></div>
+  <!--
+    PUT YOUR APP ADDRESS BELOW, in place of PASTE_YOUR_EXEC_ADDRESS_HERE (twice).
+    It is the "Web app URL" from Apps Script: Deploy > Manage deployments. It ends in /exec.
+  -->
+  <iframe id="app" title="Strong Bond Group"
+    src="https://script.google.com/macros/s/AKfycbxNC2PdCZjX6na9hI7RMqPggSA33JUwggI4IaDcjsrHyrI7EbJGNE9DvClnVTci1ejYhA/exec"
+    allow="microphone; camera; clipboard-write; fullscreen; geolocation"></iframe>
+  <script>
+    document.getElementById('direct').href = 'https://script.google.com/macros/s/AKfycbxNC2PdCZjX6na9hI7RMqPggSA33JUwggI4IaDcjsrHyrI7EbJGNE9DvClnVTci1ejYhA/exec';
+  </script>
+</body>
+</html>
